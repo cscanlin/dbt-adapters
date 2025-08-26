@@ -59,3 +59,5 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 <a href="https://github.com/dbt-labs/dbt-adapters/graphs/contributors">
     <img src="https://contrib.rocks/image?repo=dbt-labs/dbt-adapters" />
 </a>
+
+test
